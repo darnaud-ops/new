@@ -1,0 +1,115 @@
+{
+  "model": "us.amazon.nova-micro-v1:0",
+  "region": "us-west-2",
+  "temperature": 0,
+  "max_tokens": 5,
+  "short_prompt": {
+    "correct": 10,
+    "n": 13,
+    "total_input_tokens": 932,
+    "total_output_tokens": 26,
+    "predictions": {
+      "B1": "billing",
+      "B2": "billing",
+      "B3": "billing",
+      "B4": "billing",
+      "T1": "unclear",
+      "T2": "technical",
+      "T3": "unclear",
+      "T4": "unclear",
+      "A1": "account",
+      "A2": "account",
+      "A3": "account",
+      "A4": "account",
+      "O1": "unclear"
+    },
+    "routed_to": {
+      "B1": "billing",
+      "B2": "billing",
+      "B3": "billing",
+      "B4": "billing",
+      "T1": "human_review",
+      "T2": "technical",
+      "T3": "human_review",
+      "T4": "human_review",
+      "A1": "account",
+      "A2": "account",
+      "A3": "account",
+      "A4": "account",
+      "O1": "human_review"
+    }
+  },
+  "refined_prompt": {
+    "correct": 13,
+    "n": 13,
+    "total_input_tokens": 1634,
+    "total_output_tokens": 26,
+    "predictions": {
+      "B1": "billing",
+      "B2": "billing",
+      "B3": "billing",
+      "B4": "billing",
+      "T1": "technical",
+      "T2": "technical",
+      "T3": "technical",
+      "T4": "technical",
+      "A1": "account",
+      "A2": "account",
+      "A3": "account",
+      "A4": "account",
+      "O1": "unclear"
+    },
+    "routed_to": {
+      "B1": "billing",
+      "B2": "billing",
+      "B3": "billing",
+      "B4": "billing",
+      "T1": "technical",
+      "T2": "technical",
+      "T3": "technical",
+      "T4": "technical",
+      "A1": "account",
+      "A2": "account",
+      "A3": "account",
+      "A4": "account",
+      "O1": "human_review"
+    }
+  },
+  "by_category": {
+    "billing": {
+      "tickets": 4,
+      "short_correct": 4,
+      "refined_correct": 4
+    },
+    "technical": {
+      "tickets": 4,
+      "short_correct": 1,
+      "refined_correct": 4
+    },
+    "account": {
+      "tickets": 4,
+      "short_correct": 4,
+      "refined_correct": 4
+    },
+    "unclear": {
+      "tickets": 1,
+      "short_correct": 1,
+      "refined_correct": 1
+    }
+  },
+  "cost": {
+    "short": {
+      "mean_in": 71.6923076923077,
+      "mean_out": 2.0,
+      "per_ticket": 2.7892307692307695e-06,
+      "per_month": 0.027892307692307695
+    },
+    "refined": {
+      "mean_in": 125.6923076923077,
+      "mean_out": 2.0,
+      "per_ticket": 4.679230769230769e-06,
+      "per_month": 0.04679230769230769
+    }
+  },
+  "converse_calls": 26
+}
