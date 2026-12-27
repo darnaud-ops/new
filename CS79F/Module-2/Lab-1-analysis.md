@@ -59,17 +59,3 @@ I predicted consistency. My reason was, "Consistency, because identical appointm
 ## Step 6: Foundation model
 
 I would start with a tabular classifier instead of a foundation model. Structured appointment fields and a single probability output favor a repeatable classifier. Consistency was the deciding property I predicted, and it remains the deciding property after the comparison. I would test a foundation model only if unstructured notes or messages became essential inputs, after a privacy review.
-
-## Reflection draft for review
-
-These answers were drafted with AI assistance under the accommodation Daz described. The assignment page marks reflections as student-authored, so Daz should confirm the accommodation covers this section and revise the wording before submission.
-
-1. I predicted 0.05 because a missed session costs more than an extra reminder. Using my estimates, the threshold is 0.50 divided by 25, or 0.02. My guess was more conservative than the cost calculation. At a 0.03 no-show risk, the expected missed-session cost is 0.75, which exceeds the 0.50 reminder cost, so the extra reminder is worthwhile.
-
-2. If one tutoring center records late cancellations as no-shows and another does not, the model learns two different meanings for the same label. A random test split from those mixed records might show a strong score because the same recording habits appear in both training and test data. In a center with different habits, the model might send reminders to students who already canceled. I would standardize the label and test on a later term and a separate tutoring center before using the score.
-
-3. A 0.5 threshold would skip reminders when a student's no-show risk is between 0.02 and 0.5. At a 0.10 risk, the expected loss is 2.50, while the extra reminder costs only 0.50 under my estimates.
-
-## AI use disclosure
-
-I used AI assistants to structure the framing, review the SMC tutoring page, check the arithmetic, and draft reflection answers. I supplied both predictions and their reasons before the calculations. I will review the draft and confirm with my instructor how my approved accommodation applies to the reflection section.
