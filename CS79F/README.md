@@ -21,6 +21,4 @@ Coursework portfolio for Daz Arnaud, Santa Monica College, Fall 2026.
 
 In Module 4, `M04L1-Arnaud.ipynb` is the final version of Lab 1. The `Lab-1` files are an earlier version.
 
-## AI use
-
-AI tools wrote code and drafted text for this work. Each write-up has a note that says what was used. The AWS account number is covered in the public copies.
+The AWS account number is covered in these copies.
