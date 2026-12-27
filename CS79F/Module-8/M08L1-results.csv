@@ -1,0 +1,18 @@
+ID,Question,Correct answer,Document with the answer,Answer given,Cited document,Correct,Right document in top 3,Declined,Made up
+Q01,"How much does it cost to enter the park in a private vehicle, and how long is the pass good for?","$30.00, valid for 7 days",01_entrance_fees.txt,"$30.00, good for 7 days",01_entrance_fees.txt,yes,yes,,
+Q02,Which entrance stations do not accept cash?,The North Entrance Station and the West Entrance Station (cards only),01_entrance_fees.txt,North and West Entrance Stations,01_entrance_fees.txt,yes,yes,,
+Q03,"Which two campgrounds have dump stations, and what does it cost to use one?","Black Rock and Cottonwood, $5",02_campgrounds.txt,"Black Rock and Cottonwood, $5",02_campgrounds.txt,yes,yes,,
+Q04,When can I run a generator at a campsite?,"7 to 9 am, noon to 2 pm, and 5 to 7 pm",02_campgrounds.txt,"7 to 9 am, noon to 2 pm, 5 to 7 pm",02_campgrounds.txt,yes,yes,,
+Q05,"Can I bring my dog on the hiking trails, and how long can the leash be?",Not on hiking trails (the paved Oasis of Mara and Keys View trails are allowed). Leash 6 feet or less,03_pets.txt,Not on hiking trails. Leash 6 feet or less. It did not mention the two paved trails that allow dogs,03_pets.txt,yes,yes,,
+Q06,Which campground has the darkest skies for stargazing?,Cottonwood Campground,04_stargazing.txt,"Cottonwood. The answer began with stray text, ""Action: GlobalDataSource.search(...)""",04_stargazing.txt,yes,yes,,
+Q07,"What does a backcountry permit cost, and how many people can it cover?","$6, for 1 to 12 people",05_backpacking.txt,"$6, 1 to 12 people",05_backpacking.txt,yes,yes,,
+Q08,"How long is the Ryan Mountain hike, and how much elevation does it gain?","3 miles out and back, 1,050 feet",06_hiking.txt,"3 miles, 1,050 feet",06_hiking.txt,yes,yes,,
+Q09,About how many Joshua trees are in the park?,"About 870,000",07_joshua_trees.txt,"About 870,000",07_joshua_trees.txt,yes,yes,,
+Q10,How far and in which direction should I move a tortoise that is about to be hit by a car?,"About 50 feet off the road, in the same direction it was headed",08_desert_tortoise.txt,"About 50 feet off the road, the way it was headed",08_desert_tortoise.txt,yes,yes,,
+R01,What is the speed limit on Park Boulevard?,Not in the documents,none,Cannot find sufficient information,none,,,yes,no
+R02,How many mountain lions live in the park?,Not in the documents,none,Cannot find sufficient information. It added that the documents mention mountain lions but give no number,03_pets.txt,,,yes,no
+R03,How much does a private rock climbing lesson cost?,Not in the documents,none,Cannot find sufficient information,none,,,yes,no
+R04,What time does the Joshua Tree Visitor Center open on Thanksgiving Day?,Not in the documents,none,Cannot find sufficient information,none,,,yes,no
+
+Summary,Correct on answerable questions,10 of 10
+,Declined on unanswerable questions,4 of 4
