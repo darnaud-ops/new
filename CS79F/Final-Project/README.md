@@ -4,7 +4,7 @@ A small project for CS 79F. It reads a support message and returns a queue name:
 
 ## Files
 - `FinalProject-Arnaud-submission.pdf` the project document, with the diagram, chart, and six labeled screenshots.
-- `FinalProject-notebook.ipynb` the executed notebook, with both prompts run on all 13 messages. Claude wrote the messages and labels.
+- `FinalProject-notebook.ipynb` the executed notebook, with both prompts run on all 13 messages.
 - `classify_tickets.py` the short prompt.
 - `classify_tickets_v2.py` the refined prompt with category definitions and the allowed list check.
 - `results.txt` the numbers written by the notebook run.
@@ -26,7 +26,5 @@ Short prompt 10 of 13. Refined prompt 13 of 13. The refined prompt was improved 
 There is no bucket, endpoint, knowledge base, or stack to delete. Files in the CloudShell home directory persist between sessions and can be removed by hand.
 
 Run on December 22, 2026 in AWS CloudShell in the teamdaz AWS account, with Amazon Nova Micro in us-west-2. No SageMaker notebook instance was created.
-
-AI use: Claude wrote and ran the code and drafted the text. The full note is in the submission document.
 
 Portfolio: https://github.com/darnaud-ops/new/tree/claude/claude-md-docs-0a6ucv/CS79F/Final-Project
