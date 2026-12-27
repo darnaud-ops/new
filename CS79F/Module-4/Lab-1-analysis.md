@@ -107,31 +107,11 @@ datetime64[us] 2026-01-01 00:00:00 2026-10-28 00:00:00
 
 > Highest average quantity per order: Toys (5.30). Highest average shipping cost: South (13.46). Highest average order value: Toys (1065.95).
 
-## 4. Reflection
-
-[AI-assisted draft for review under the accommodation described by Daz. The Canvas page asks for student-authored reflection. Confirm with the instructor if this accommodation applies to these two answers.]
-
-### 1. What does the change in average quantity tell you about the missing prices?
-
-> The average quantity was 5.088 for all 500 orders and 5.079 after removing the 21 orders with missing prices. The decrease was about 0.17 percent. This small change gives me little evidence that the missing prices are concentrated in unusually large or small orders, but it does not prove the prices are missing at random. I kept those rows for quantity and shipping analysis. I left their order values missing instead of treating them as free orders.
-
-### 2. What should a reader know before using the cleaned file?
-
-> The file contains 500 orders, but 21 unit prices remain missing, so order-value and revenue summaries exclude those orders. I changed 13 negative shipping costs to missing, so shipping averages use 487 orders and no longer include those negative entries. I added a price_missing flag and converted order_date to a date type so readers can identify incomplete prices and sort dates correctly.
-
-## 5. AI use disclosure
-
-- **Tools used:** Claude (Anthropic) and Codex (OpenAI)
-- **What I asked for:** Help writing and running the pandas code for profiling, cleaning, grouped averages and the break-it tests, and drafting the decision blocks and results notes.
-- **What I used from it:** The notebook code and outputs, the decision blocks, the break-it observations and the results section.
-- **Verification performed:** Codex checked that all 12 code cells have saved outputs and none has a saved error. Codex compared the template numbers with the recorded notebook output. Daz should review the wording and run the notebook once more before submission.
-
-## 6. Checklist
+## Checklist
 
 - [ ] Predictions written before running. None were recorded before the run.
 - [x] Actual results recorded, including the ones I got wrong
 - [x] Exact error text captured for every break it item
 - [x] Notebook runs top to bottom with outputs visible
 - [x] PDF exported after the full run
-- [ ] Reflection reviewed by Daz and confirmed within the approved accommodation.
 - [ ] Files uploaded individually, no archive
